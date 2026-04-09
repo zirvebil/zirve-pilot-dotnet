@@ -1,0 +1,6 @@
+@zirve_pilot_dotnet_HostAddress = http://localhost:5070
+
+GET {{zirve_pilot_dotnet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
